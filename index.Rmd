@@ -9,6 +9,9 @@ author:
 ## Keep image URLs without an extension, such as the R-universe badges, as
 ## they are instead of adding '.png' to them.
 default-image-extension: ""
+## Quarto ignores the html_document options below, so include the header
+## with the favicon links here.
+include-in-header: header.html
 output:
   html_document:
     includes:
