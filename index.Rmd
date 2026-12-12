@@ -302,6 +302,15 @@ library("sessioninfo")
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/jaffelab)](https://github.com/LieberInstitute/jaffelab/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/jaffelab)](https://github.com/LieberInstitute/jaffelab/pulls)
 
+* `r Githubpkg("LieberInstitute/slurmjobs")`
+
+[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![Codecov test coverage](https://codecov.io/gh/LieberInstitute/slurmjobs/branch/devel/graph/badge.svg)](https://app.codecov.io/gh/LieberInstitute/slurmjobs?branch=devel)
+[![R build status](https://github.com/LieberInstitute/slurmjobs/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/LieberInstitute/slurmjobs/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/LieberInstitute/slurmjobs/actions/workflows/r-universe.yml/badge.svg)](https://github.com/LieberInstitute/slurmjobs/actions/workflows/r-universe.yml)
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/slurmjobs)](https://github.com/LieberInstitute/slurmjobs/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/slurmjobs)](https://github.com/LieberInstitute/slurmjobs/pulls)
+
 ## Historical packages
 
 * `r Biocpkg("brainflowprobes")`
@@ -362,6 +371,16 @@ Note: some of these GitHub repositories are currently private but will eventuall
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/10xPilot_snRNAseq-human)](https://github.com/LieberInstitute/10xPilot_snRNAseq-human/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/10xPilot_snRNAseq-human)](https://github.com/LieberInstitute/10xPilot_snRNAseq-human/pulls)
 
+* `r Githubpkg("LieberInstitute/ageNeunSortedWGBS")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/ageNeunSortedWGBS)](https://github.com/LieberInstitute/ageNeunSortedWGBS/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/ageNeunSortedWGBS)](https://github.com/LieberInstitute/ageNeunSortedWGBS/pulls)
+
+* `r Githubpkg("LieberInstitute/BiocMAP")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/BiocMAP)](https://github.com/LieberInstitute/BiocMAP/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/BiocMAP)](https://github.com/LieberInstitute/BiocMAP/pulls)
+
 * `r Githubpkg("LieberInstitute/brain-epigenomics")`
 
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/brain-epigenomics)](https://github.com/LieberInstitute/brain-epigenomics/issues)
@@ -379,10 +398,25 @@ Note: some of these GitHub repositories are currently private but will eventuall
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/dbFinder)](https://github.com/LieberInstitute/dbFinder/pulls)
 -->
 
+* `r Githubpkg("LieberInstitute/brainstorm")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/brainstorm)](https://github.com/LieberInstitute/brainstorm/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/brainstorm)](https://github.com/LieberInstitute/brainstorm/pulls)
+
+* `r Githubpkg("LieberInstitute/dlpfc_asd")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/dlpfc_asd)](https://github.com/LieberInstitute/dlpfc_asd/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/dlpfc_asd)](https://github.com/LieberInstitute/dlpfc_asd/pulls)
+
 * `r Githubpkg("LieberInstitute/DLPFC_snRNAseq")`
 
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/DLPFC_snRNAseq)](https://github.com/LieberInstitute/DLPFC_snRNAseq/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/DLPFC_snRNAseq)](https://github.com/LieberInstitute/DLPFC_snRNAseq/pulls)
+
+* `r Githubpkg("LieberInstitute/fentanyl_rat_hb_amy")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/fentanyl_rat_hb_amy)](https://github.com/LieberInstitute/fentanyl_rat_hb_amy/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/fentanyl_rat_hb_amy)](https://github.com/LieberInstitute/fentanyl_rat_hb_amy/pulls)
 
 * `r Githubpkg("LieberInstitute/globus")`
 
@@ -396,6 +430,26 @@ Note: some of these GitHub repositories are currently private but will eventuall
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/goesHyde_mdd_rnaseq)](https://github.com/LieberInstitute/goesHyde_mdd_rnaseq/pulls)
 -->
 
+* `r Githubpkg("LieberInstitute/Habenula_Pilot")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/Habenula_Pilot)](https://github.com/LieberInstitute/Habenula_Pilot/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/Habenula_Pilot)](https://github.com/LieberInstitute/Habenula_Pilot/pulls)
+
+* `r Githubpkg("LieberInstitute/Habenula_Visium")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/Habenula_Visium)](https://github.com/LieberInstitute/Habenula_Visium/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/Habenula_Visium)](https://github.com/LieberInstitute/Habenula_Visium/pulls)
+
+* `r Githubpkg("LieberInstitute/Hb_multiome")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/Hb_multiome)](https://github.com/LieberInstitute/Hb_multiome/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/Hb_multiome)](https://github.com/LieberInstitute/Hb_multiome/pulls)
+
+* `r Githubpkg("LieberInstitute/Human_DLPFC_Deconvolution")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/Human_DLPFC_Deconvolution)](https://github.com/LieberInstitute/Human_DLPFC_Deconvolution/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/Human_DLPFC_Deconvolution)](https://github.com/LieberInstitute/Human_DLPFC_Deconvolution/pulls)
+
 * `r Githubpkg("LieberInstitute/HumanPilot")`
 
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/HumanPilot)](https://github.com/LieberInstitute/HumanPilot/issues)
@@ -406,15 +460,55 @@ Note: some of these GitHub repositories are currently private but will eventuall
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/jhpce_module_config)](https://github.com/LieberInstitute/jhpce_module_config/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/jhpce_module_config)](https://github.com/LieberInstitute/jhpce_module_config/pulls)
 
-* `r Githubpkg("LieberInstitute/jhpce_mod_source")`
+* `r Githubpkg("LieberInstitute/jhpce_module_source")`
 
-[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/jhpce_mod_source)](https://github.com/LieberInstitute/jhpce_mod_source/issues)
-[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/jhpce_mod_source)](https://github.com/LieberInstitute/jhpce_mod_source/pulls)
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/jhpce_module_source)](https://github.com/LieberInstitute/jhpce_module_source/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/jhpce_module_source)](https://github.com/LieberInstitute/jhpce_module_source/pulls)
+
+* `r Githubpkg("LieberInstitute/LFF_spatial_ERC")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/LFF_spatial_ERC)](https://github.com/LieberInstitute/LFF_spatial_ERC/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/LFF_spatial_ERC)](https://github.com/LieberInstitute/LFF_spatial_ERC/pulls)
+
+* `r Githubpkg("LieberInstitute/living_brain_reanalysis")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/living_brain_reanalysis)](https://github.com/LieberInstitute/living_brain_reanalysis/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/living_brain_reanalysis)](https://github.com/LieberInstitute/living_brain_reanalysis/pulls)
+
+* `r Githubpkg("LieberInstitute/Posit_Connect_shiny_apps")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/Posit_Connect_shiny_apps)](https://github.com/LieberInstitute/Posit_Connect_shiny_apps/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/Posit_Connect_shiny_apps)](https://github.com/LieberInstitute/Posit_Connect_shiny_apps/pulls)
 
 * `r Githubpkg("LieberInstitute/qsva_brain")`
 
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/qsva_brain)](https://github.com/LieberInstitute/qsva_brain/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/qsva_brain)](https://github.com/LieberInstitute/qsva_brain/pulls)
+
+* `r Githubpkg("LieberInstitute/qsvaRPkgDemo")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/qsvaRPkgDemo)](https://github.com/LieberInstitute/qsvaRPkgDemo/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/qsvaRPkgDemo)](https://github.com/LieberInstitute/qsvaRPkgDemo/pulls)
+
+* `r Githubpkg("LieberInstitute/RNAseq-pipeline")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/RNAseq-pipeline)](https://github.com/LieberInstitute/RNAseq-pipeline/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/RNAseq-pipeline)](https://github.com/LieberInstitute/RNAseq-pipeline/pulls)
+
+* `r Githubpkg("LieberInstitute/septum_lateral")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/septum_lateral)](https://github.com/LieberInstitute/septum_lateral/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/septum_lateral)](https://github.com/LieberInstitute/septum_lateral/pulls)
+
+* `r Githubpkg("LieberInstitute/smoking-nicotine-mouse")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/smoking-nicotine-mouse)](https://github.com/LieberInstitute/smoking-nicotine-mouse/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/smoking-nicotine-mouse)](https://github.com/LieberInstitute/smoking-nicotine-mouse/pulls)
+
+* `r Githubpkg("LieberInstitute/spatial_NAc")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/spatial_NAc)](https://github.com/LieberInstitute/spatial_NAc/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/spatial_NAc)](https://github.com/LieberInstitute/spatial_NAc/pulls)
 
 * `r Githubpkg("LieberInstitute/spatialDLPFC")`
 
@@ -431,12 +525,27 @@ Note: some of these GitHub repositories are currently private but will eventuall
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/SPEAQeasy-example)](https://github.com/LieberInstitute/SPEAQeasy-example/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/SPEAQeasy-example)](https://github.com/LieberInstitute/SPEAQeasy-example/pulls)
 
+* `r Githubpkg("LieberInstitute/SPEAQeasyWorkshop2020")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/SPEAQeasyWorkshop2020)](https://github.com/LieberInstitute/SPEAQeasyWorkshop2020/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/SPEAQeasyWorkshop2020)](https://github.com/LieberInstitute/SPEAQeasyWorkshop2020/pulls)
+
+* `r Githubpkg("LieberInstitute/SPEAQeasyWorkshop2023")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/SPEAQeasyWorkshop2023)](https://github.com/LieberInstitute/SPEAQeasyWorkshop2023/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/SPEAQeasyWorkshop2023)](https://github.com/LieberInstitute/SPEAQeasyWorkshop2023/pulls)
+
 <!--
 * `r Githubpkg("LieberInstitute/twas")`
 
 [![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/twas)](https://github.com/LieberInstitute/twas/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/twas)](https://github.com/LieberInstitute/twas/pulls)
 -->
+
+* `r Githubpkg("LieberInstitute/TREG_paper")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/TREG_paper)](https://github.com/LieberInstitute/TREG_paper/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/TREG_paper)](https://github.com/LieberInstitute/TREG_paper/pulls)
 
 * `r Githubpkg("LieberInstitute/VistoSeg")`
 
@@ -587,6 +696,11 @@ Note: some of these GitHub repositories are currently private but will eventuall
 
 [![GitHub issues](https://img.shields.io/github/issues/lcolladotor/team_surveys)](https://github.com/lcolladotor/team_surveys/issues)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/lcolladotor/team_surveys)](https://github.com/lcolladotor/team_surveys/pulls)
+
+* `r Githubpkg("LieberInstitute/template_project")`
+
+[![GitHub issues](https://img.shields.io/github/issues/LieberInstitute/template_project)](https://github.com/LieberInstitute/template_project/issues)
+[![GitHub pulls](https://img.shields.io/github/issues-pr/LieberInstitute/template_project)](https://github.com/LieberInstitute/template_project/pulls)
 
 # Misc
 
